@@ -1,0 +1,32 @@
+---
+description: "Извлекает компонент локального имени значения QName в виде xs:NCName."
+---
+
+# local-name-from-QName()
+
+Извлекает компонент локального имени значения QName в виде `xs:NCName`.
+
+_Доступно в XPath 2.0, XSLT 2.0, XQuery 1.0 и более поздних версиях. Доступно во всех изданиях Saxon. Доступно для всех платформ._
+
+## Синтаксис
+
+```
+local-name-from-QName($arg as xs:QName?) ➔  xs:NCName?
+```
+
+Аргументы:
+
+`$arg`
+: `xs:QName?`
+: QName, локальная часть которого требуется.
+
+**Результат:** `xs:NCName?`
+
+## Пространство имен
+
+`http://www.w3.org/2005/xpath-functions`
+
+## Ссылки
+
+-   [XPath 3.1 Functions and Operators](https://www.w3.org/TR/xpath-functions-31/#func-local-name-from-QName)
+-   [Saxon](https://www.saxonica.com/html/documentation12/functions/fn/local-name-from-QName.html)
