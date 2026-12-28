@@ -29,7 +29,7 @@ hide:
 
     Справочник по функциям XPath
 
-    [:octicons-arrow-right-24: XPath](/xpath/) <small>1.0</small>
+    [:octicons-arrow-right-24: XPath](/xpath/) <small>1.0, 2.0, 3.0</small>
 
 -   :material-file-document-outline:{ .lg .middle } **Гайды**
 
